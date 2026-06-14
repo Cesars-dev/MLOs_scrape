@@ -1,0 +1,345 @@
+{
+  "target_company": "CasaBella Financial Services, LLC",
+  "total_mlos": 30,
+  "verified_count": 22,
+  "unmatched_count": 8,
+  "verified": [
+    {
+      "nmls_id": "2696251",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2696251",
+      "name": "CARMENZA DIAZ",
+      "phone": "(772) 807-8884",
+      "all_phones": "(772) 807-8884",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2091984",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2091984",
+      "name": "Claudia Fernandez Ruiz",
+      "phone": "(561) 351-9825",
+      "all_phones": "(561) 351-9825",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1133601",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1133601",
+      "name": "David J Ortiz",
+      "phone": "(772) 812-8184",
+      "all_phones": "(772) 812-8184",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2727963",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2727963",
+      "name": "EUSEBIA ZORRILLA",
+      "phone": "(757) 663-1108",
+      "all_phones": "(757) 663-1108",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "347790",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/347790",
+      "name": "Edgar Luis Morataya",
+      "phone": "(772) 905-2427",
+      "all_phones": "(772) 905-2427; (772) 673-5932",
+      "email": "",
+      "current_sponsor": "Casabella Financial Services, LLC",
+      "current_position": "Operational Manager/Loan Officer",
+      "city": "Houston",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "1761088",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1761088",
+      "name": "Elorges Eriscar",
+      "phone": "(561) 901-8037",
+      "all_phones": "(561) 901-8037",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2675637",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2675637",
+      "name": "Elvys O Castellanos Morales",
+      "phone": "(561) 215-6318",
+      "all_phones": "(561) 215-6318",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2695672",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2695672",
+      "name": "Glenys Y Arias-Perez",
+      "phone": "(201) 315-8882",
+      "all_phones": "(201) 315-8882",
+      "email": "",
+      "current_sponsor": "Casabella Financial",
+      "current_position": "Loan Officer",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1814180",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1814180",
+      "name": "Hector Vladimir Morataya SR",
+      "phone": "(848) 250-9224",
+      "all_phones": "(848) 250-9224",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Houston",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "1122091",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1122091",
+      "name": "Isabel Rosario-Goodmote",
+      "phone": "(561) 541-6256",
+      "all_phones": "(561) 541-6256",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1713836",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1713836",
+      "name": "Julie Pauline Sanchez Arias",
+      "phone": "(772) 538-7653",
+      "all_phones": "(772) 538-7653",
+      "email": "",
+      "current_sponsor": "Casabella Financial Services, LLC",
+      "current_position": "Mortgage Loan Ofiicer",
+      "city": "Houston",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2102459",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2102459",
+      "name": "Lieny Enriquez Chinea",
+      "phone": "(561) 685-4597",
+      "all_phones": "(561) 685-4597",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1484032",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1484032",
+      "name": "MARIA D ROARO ORTIZ",
+      "phone": "(772) 905-2427",
+      "all_phones": "(772) 905-2427; (772) 200-2840",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Houston",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2032924",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2032924",
+      "name": "MERCIDIEU RAYMOND",
+      "phone": "(561) 324-0984",
+      "all_phones": "(561) 324-0984; (772) 905-4895",
+      "email": "rmercidieu@gmail.com",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "rmercidieu@gmail.com",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1449523",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1449523",
+      "name": "Melissa Ann Grose",
+      "phone": "(772) 812-1422",
+      "all_phones": "(772) 812-1422",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2462429",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2462429",
+      "name": "Mileidys Polo",
+      "phone": "(772) 905-2427",
+      "all_phones": "(772) 905-2427",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1415045",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1415045",
+      "name": "Olga Lucia Mejia",
+      "phone": "(772) 236-2440",
+      "all_phones": "(772) 236-2440",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Loan Originator",
+      "city": "Houston",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "1256458",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1256458",
+      "name": "Rudy Pedraza",
+      "phone": "(772) 361-5126",
+      "all_phones": "(772) 361-5126",
+      "email": "edgar@casabellafinancial.com",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "edgar@casabellafinancial.com",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2581824",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2581824",
+      "name": "Shehera Banu Shaik",
+      "phone": "(469) 586-7919",
+      "all_phones": "(469) 586-7919",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1415041",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1415041",
+      "name": "Silvana Rebelo",
+      "phone": "(772) 626-8244",
+      "all_phones": "(772) 626-8244",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1938818",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1938818",
+      "name": "Suchithra Balachandran",
+      "phone": "(346) 220-7178",
+      "all_phones": "(346) 220-7178",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Houston",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2397337",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2397337",
+      "name": "Yaimara Perez Cortes",
+      "phone": "(772) 999-4925",
+      "all_phones": "(772) 999-4925",
+      "email": "",
+      "current_sponsor": "CasaBella Financial Services, LLC",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Palm City",
+      "state": "FL"
+    }
+  ],
+  "unmatched": [
+    {
+      "nmls_id": "2689462",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2689462",
+      "name": "Amparo Maria Jarquin",
+      "current_sponsor": "",
+      "phones": [
+        "(772) 626-8544"
+      ]
+    },
+    {
+      "nmls_id": "2291719",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2291719",
+      "name": "Ana Esther Farias",
+      "current_sponsor": "Everett Financial, Inc.",
+      "phones": [
+        "(772) 678-5669"
+      ]
+    },
+    {
+      "nmls_id": "2009326",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2009326",
+      "name": "Gustavo Renan Delgado",
+      "current_sponsor": "",
+      "phones": [
+        "(201) 472-5117"
+      ]
+    },
+    {
+      "nmls_id": "1801803",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1801803",
+      "name": "Juan Sebastian Parada",
+      "current_sponsor": "CasaBella Financials Services, LLC",
+      "phones": [
+        "(561) 981-6306"
+      ]
+    },
+    {
+      "nmls_id": "2690366",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2690366",
+      "name": "",
+      "current_sponsor": "",
+      "phones": []
+    },
+    {
+      "nmls_id": "1624897",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1624897",
+      "name": "Roosevelt Vilbrun",
+      "current_sponsor": "GI Nation Wide Lending",
+      "phones": [
+        "(888) 346-5604",
+        "(214) 722-5953"
+      ]
+    },
+    {
+      "nmls_id": "1953644",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1953644",
+      "name": "Vanessa Joy Quiles Miss",
+      "current_sponsor": "Debt Does Deals, LLC",
+      "phones": [
+        "(772) 905-7259"
+      ]
+    },
+    {
+      "nmls_id": "373598",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/373598",
+      "name": "Wilmer Flores",
+      "current_sponsor": "Vic\u2019s Picks Realty",
+      "phones": [
+        "(772) 812-0832"
+      ]
+    }
+  ]
+}

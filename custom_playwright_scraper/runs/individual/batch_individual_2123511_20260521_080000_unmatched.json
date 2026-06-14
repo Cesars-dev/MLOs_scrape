@@ -1,0 +1,104 @@
+{
+  "target_company": "Glory Mortgage LLC",
+  "target_nmls_id": 2123511,
+  "note": "These 12 MLOs did NOT match the target company. Check each: some have empty sponsor (page function didn't extract employer), some have different company (legitimate false positive from NMLS search), and one has a near-miss variant 'Glory Mortgage Inc'.",
+  "unmatched_count": 12,
+  "unmatched": [
+    {
+      "nmls_id": "2821134",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2821134",
+      "name": "Austin Aronn Young",
+      "current_sponsor": "",
+      "phones": ["(352) 607-6354"],
+      "issue": "No sponsor extracted — page function may have missed employer data"
+    },
+    {
+      "nmls_id": "2460410",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2460410",
+      "name": "Balazs Doyle",
+      "current_sponsor": "",
+      "phones": ["(443) 277-6222"],
+      "issue": "No sponsor extracted"
+    },
+    {
+      "nmls_id": "2756866",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2756866",
+      "name": "Brandon Jamal James",
+      "current_sponsor": "",
+      "phones": ["(919) 280-0486"],
+      "issue": "No sponsor extracted"
+    },
+    {
+      "nmls_id": "418855",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/418855",
+      "name": "Catherine Sue Muzaffer",
+      "current_sponsor": "Glory Mortgage Inc",
+      "phones": ["(303) 501-2661"],
+      "issue": "NEAR-MISS: sponsor 'Glory Mortgage Inc' vs target 'Glory Mortgage LLC' — normalized 'glorymortgageinc' does NOT match 'glorymortgagellc' via bidirectional substring. Might be same company under a different legal suffix."
+    },
+    {
+      "nmls_id": "2630691",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2630691",
+      "name": "Cheree A Clemons",
+      "current_sponsor": "",
+      "phones": ["(512) 265-6988"],
+      "issue": "No sponsor extracted"
+    },
+    {
+      "nmls_id": "2514892",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2514892",
+      "name": "Chris Leonord",
+      "current_sponsor": "Network Funding, L.P.",
+      "phones": ["(561) 346-3139"],
+      "issue": "Different company — not associated with Glory Mortgage"
+    },
+    {
+      "nmls_id": "396582",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/396582",
+      "name": "Damien Ali Johnson",
+      "current_sponsor": "Reliance First Capital, LLC",
+      "phones": ["(704) 970-1483"],
+      "issue": "Different company — not associated with Glory Mortgage"
+    },
+    {
+      "nmls_id": "1436316",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1436316",
+      "name": "Derrick Finch Jr",
+      "current_sponsor": "",
+      "phones": ["(919) 333-6817"],
+      "issue": "No sponsor extracted"
+    },
+    {
+      "nmls_id": "2808373",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2808373",
+      "name": "Jorge Leonardo Albert Arias",
+      "current_sponsor": "Empire Network Realty",
+      "phones": ["(407) 633-2207"],
+      "issue": "Different company — not associated with Glory Mortgage"
+    },
+    {
+      "nmls_id": "2423674",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2423674",
+      "name": "Joseph N Odell Sr",
+      "current_sponsor": "",
+      "phones": ["(919) 637-3534"],
+      "issue": "No sponsor extracted"
+    },
+    {
+      "nmls_id": "1217025",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1217025",
+      "name": "La Toya Hollice Coleman",
+      "current_sponsor": "",
+      "phones": ["(832) 872-1337"],
+      "issue": "No sponsor extracted"
+    },
+    {
+      "nmls_id": "2310702",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2310702",
+      "name": "Moses Uchenna Ohale Jr",
+      "current_sponsor": "Risk Strategies",
+      "phones": ["(443) 915-2593", "(031) 007-8212"],
+      "issue": "Different company — not associated with Glory Mortgage"
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "target_company": "Glory Mortgage",
+  "target_nmls_id": "2123511",
+  "total_mlos": 21,
+  "verified_count": 18,
+  "unmatched_count": 3,
+  "verified": [
+    {
+      "nmls_id": "2310702",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2310702",
+      "name": "Moses Uchenna Ohale Jr",
+      "phone": "(443) 915-2593",
+      "all_phones": "(443) 915-2593",
+      "email": "",
+      "current_sponsor": "Glory Mortgage | Risk Strategies | Lower, LLC | Mariner Finance, LLC | All Financial Services, LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Mortgage Loan Officer",
+          "city": "daytona beach",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Risk Strategies",
+          "position": "Account Executive",
+          "city": "cleveland",
+          "state": "OH",
+          "nmls_id": ""
+        },
+        {
+          "name": "Lower, LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "1124061"
+        },
+        {
+          "name": "Mariner Finance, LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "166564"
+        },
+        {
+          "name": "All Financial Services, LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "528105"
+        }
+      ],
+      "current_position": "Mortgage Loan Officer",
+      "city": "daytona beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2487126",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2487126",
+      "name": "Vanessa Prado Inacio Wilken",
+      "phone": "(954) 419-7989",
+      "all_phones": "(954) 419-7989",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Student",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Student",
+          "position": "student",
+          "city": "Coconut Creek",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2821134",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2821134",
+      "name": "Austin Aronn Young",
+      "phone": "(352) 607-6354",
+      "all_phones": "(352) 607-6354",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Arium Real Estate",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Arium Real Estate",
+          "position": "Real Estate Agent",
+          "city": "Gainesville",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2400221",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2400221",
+      "name": "Serge Phanord",
+      "phone": "(786) 200-4075",
+      "all_phones": "(786) 200-4075",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Florida Retirement System Investment Plan Trust Fund",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Florida Retirement System Investment Plan Trust Fund",
+          "position": "Retirement",
+          "city": "Tallahassee",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "350252",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/350252",
+      "name": "Ryan Douglas Rickey",
+      "phone": "(503) 475-5613",
+      "all_phones": "(503) 475-5613",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Rickey's Jerky",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Rickey's Jerky",
+          "position": "owner",
+          "city": "Largo",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2808373",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2808373",
+      "name": "Jorge Leonardo Albert Arias",
+      "phone": "(407) 633-2207",
+      "all_phones": "(407) 633-2207",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Empire Network Realty",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Empire Network Realty",
+          "position": "Realtor (Real Estate Sales Associate)",
+          "city": "Orlando",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2756866",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2756866",
+      "name": "Brandon Jamal James",
+      "phone": "(919) 280-0486",
+      "all_phones": "(919) 280-0486",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | United Pest Management",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "United Pest Management",
+          "position": "Technician",
+          "city": "Fuquay Varina",
+          "state": "NC",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "418855",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/418855",
+      "name": "Catherine Sue Muzaffer",
+      "phone": "(303) 501-2661",
+      "all_phones": "(303) 501-2661",
+      "email": "",
+      "current_sponsor": "Glory Mortgage Inc | American Financing Corporation | Cornerstone Capital Bank, SSB | DIAMOND RESIDENTIAL MORTGAGE CORPORATION | Fairway Independent Mortgage Corporation | Five Star Mortgage, LLC | Company: | JLB Corporation | Jordan West Companies Ltd | NFM Lending, LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage Inc",
+          "position": "Loan Officer",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "American Financing Corporation",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "182334"
+        },
+        {
+          "name": "Cornerstone Capital Bank, SSB",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2258"
+        },
+        {
+          "name": "DIAMOND RESIDENTIAL MORTGAGE CORPORATION",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "186805"
+        },
+        {
+          "name": "Fairway Independent Mortgage Corporation",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2289"
+        },
+        {
+          "name": "Five Star Mortgage, LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "1699804"
+        },
+        {
+          "name": "Company:",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "222730"
+        },
+        {
+          "name": "JLB Corporation",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "114937"
+        },
+        {
+          "name": "Jordan West Companies Ltd",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "392126"
+        },
+        {
+          "name": "NFM Lending, LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2893"
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2460410",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2460410",
+      "name": "Balazs Doyle",
+      "phone": "(443) 277-6222",
+      "all_phones": "(443) 277-6222",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Applebee's",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Applebee's",
+          "position": "General Manager",
+          "city": "Jacksonville",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2413746",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2413746",
+      "name": "Trevor Sweet",
+      "phone": "(603) 724-8448",
+      "all_phones": "(603) 724-8448",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Leander",
+          "state": "TX",
+          "nmls_id": "2123511"
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Leander",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "364575",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/364575",
+      "name": "Ryan Lee Shanks",
+      "phone": "(561) 460-0212",
+      "all_phones": "(561) 460-0212",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | RL Shanks LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "RL Shanks LLC",
+          "position": "Owner",
+          "city": "Amelia",
+          "state": "OH",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2630691",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2630691",
+      "name": "Cheree A Clemons",
+      "phone": "(512) 265-6988",
+      "all_phones": "(512) 265-6988",
+      "email": "",
+      "current_sponsor": "Glory Mortgage ,LLC | Olive Branch Realty & Property Management",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage ,LLC",
+          "position": "loan originator",
+          "city": "Leander",
+          "state": "TX",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Olive Branch Realty & Property Management",
+          "position": "Real Estate Broker/ Agent",
+          "city": "Manor",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "loan originator",
+      "city": "Leander",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "396582",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/396582",
+      "name": "Damien Ali Johnson",
+      "phone": "(704) 970-1483",
+      "all_phones": "(704) 970-1483",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Reliance First Capital, LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Reliance First Capital, LLC",
+          "position": "Mortgage Analyst / Loan Originator",
+          "city": "Charlotte",
+          "state": "NC",
+          "nmls_id": "58775"
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2213826",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2213826",
+      "name": "Shanida Lamberto",
+      "phone": "(305) 684-4364",
+      "all_phones": "(305) 684-4364",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Jason Harris Rela Estate, LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Jason Harris Rela Estate, LLC",
+          "position": "Realtor",
+          "city": "Plantation",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "1217025",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1217025",
+      "name": "La Toya Hollice Coleman",
+      "phone": "(832) 872-1337",
+      "all_phones": "(832) 872-1337",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Capital Group | Company:",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Officer",
+          "city": "Willis",
+          "state": "TX",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Capital Group",
+          "position": "Customer Service Rep",
+          "city": "San Antonio",
+          "state": "TX",
+          "nmls_id": ""
+        },
+        {
+          "name": "Company:",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "1165808"
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Willis",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "1436316",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1436316",
+      "name": "Derrick Finch Jr",
+      "phone": "(919) 333-6817",
+      "all_phones": "(919) 333-6817",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Guaranteed Rate Insurance",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Guaranteed Rate Insurance",
+          "position": "Insurance Agent",
+          "city": "Chicago",
+          "state": "IL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2148014",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2148014",
+      "name": "kellen alfred miller",
+      "phone": "(336) 940-8387",
+      "all_phones": "(336) 940-8387",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Wynd",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "Wynd",
+          "position": "Director",
+          "city": "Orlando",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2584784",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2584784",
+      "name": "Tomisha Lashae King",
+      "phone": "(540) 205-7046",
+      "all_phones": "(540) 205-7046",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | GLORY MORGAGE LLC | DEFENSE LOGISTICS AGENCY",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2123511"
+        },
+        {
+          "name": "GLORY MORGAGE LLC",
+          "position": "MORTGAGE LOAN ORIGINATOR",
+          "city": "DAYTONA BEACH",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "DEFENSE LOGISTICS AGENCY",
+          "position": "SENIOR CONTRACT SPECIALIST",
+          "city": "FORT BELVOIR",
+          "state": "VA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    }
+  ],
+  "unmatched": [
+    {
+      "nmls_id": "2514892",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2514892",
+      "name": "Chris Leonord",
+      "current_sponsor": "Network Funding, L.P.",
+      "phones": [
+        "(561) 346-3139"
+      ]
+    },
+    {
+      "nmls_id": "2730663",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2730663",
+      "name": "Timothy John Russell",
+      "current_sponsor": "",
+      "phones": [
+        "(828) 823-5650"
+      ]
+    },
+    {
+      "nmls_id": "2423674",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2423674",
+      "name": "Joseph N Odell Sr",
+      "current_sponsor": "",
+      "phones": [
+        "(919) 637-3534"
+      ]
+    }
+  ]
+}

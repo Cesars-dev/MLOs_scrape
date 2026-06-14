@@ -1,0 +1,51 @@
+{
+  "title": "NMLS MLO Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "enum": ["individual", "company_mlos"],
+      "default": "individual",
+      "description": "'individual' = scrape single MLO. 'company_mlos' = get all sponsored MLOs from a company.",
+      "editor": "select"
+    },
+    "nmlsIds": {
+      "title": "NMLS ID(s)",
+      "type": "array",
+      "description": "Company NMLS ID (for company_mlos) or individual NMLS ID (for individual mode).",
+      "prefill": ["1020884"],
+      "editor": "json"
+    },
+    "maxItems": {
+      "title": "Max MLOs",
+      "type": "integer",
+      "default": 100,
+      "maximum": 10000,
+      "description": "Max sponsored individuals to scrape (company_mlos mode).",
+      "editor": "number"
+    },
+    "includePhones": {
+      "title": "Extract Phones",
+      "type": "boolean",
+      "default": true,
+      "description": "Extract phone numbers from individual pages.",
+      "editor": "checkbox"
+    },
+    "twocaptchaApiKey": {
+      "title": "2Captcha API Key",
+      "type": "string",
+      "description": "Required for BotDetect CAPTCHA solving.",
+      "editor": "textfield"
+    },
+    "proxyConfiguration": {
+      "title": "Proxy",
+      "type": "object",
+      "editor": "proxy",
+      "default": { "useApifyProxy": true, "apifyProxyGroups": ["RESIDENTIAL"] },
+      "description": "Proxy configuration for scraping."
+    }
+  },
+  "required": ["mode", "nmlsIds", "twocaptchaApiKey"]
+}

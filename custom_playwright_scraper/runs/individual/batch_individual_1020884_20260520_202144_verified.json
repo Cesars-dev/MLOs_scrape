@@ -1,0 +1,664 @@
+{
+  "target_company": "i3 Lending Inc.",
+  "total_mlos": 57,
+  "verified_count": 45,
+  "unmatched_count": 12,
+  "verified": [
+    {
+      "nmls_id": "240771",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/240771",
+      "name": "ANTHONY LLOYD JENKINS",
+      "phone": "(843) 509-4850",
+      "all_phones": "(843) 509-4850; (888) 379-5123",
+      "email": "",
+      "current_sponsor": "I3 Lending Inc",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1505249",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1505249",
+      "name": "Alexander Scott Vance",
+      "phone": "(407) 821-4663",
+      "all_phones": "(407) 821-4663",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2396077",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2396077",
+      "name": "Allen Emmanuel Lulu",
+      "phone": "(240) 870-0550",
+      "all_phones": "(240) 870-0550",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "220387",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/220387",
+      "name": "Angelique Daschille Best",
+      "phone": "(301) 773-0707",
+      "all_phones": "(301) 773-0707; (240) 266-2353",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc",
+      "current_position": "Mortgage Loan Originator",
+      "city": "longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "377950",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/377950",
+      "name": "Brittni Rene Broxton",
+      "phone": "(863) 651-1523",
+      "all_phones": "(863) 651-1523",
+      "email": "",
+      "current_sponsor": "i3 Lending",
+      "current_position": "Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1025361",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1025361",
+      "name": "Bryant D Benitez Ferreira",
+      "phone": "(240) 406-0308",
+      "all_phones": "(240) 406-0308",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "784442",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/784442",
+      "name": "Cedric D Harris",
+      "phone": "(732) 238-1143",
+      "all_phones": "(732) 238-1143; (732) 791-5773",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Branch Manager",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "185921",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/185921",
+      "name": "Cynthia Renee Cash",
+      "phone": "(901) 484-6626",
+      "all_phones": "(901) 484-6626; (901) 797-9292",
+      "email": "",
+      "current_sponsor": "I3 Lending Inc",
+      "current_position": "Loan Originator",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "387148",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/387148",
+      "name": "David M Ginsburg",
+      "phone": "(954) 662-4368",
+      "all_phones": "(954) 662-4368; (866) 595-1572",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "current_position": "Loan Originator",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "202592",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/202592",
+      "name": "David Thomas Besok",
+      "phone": "(410) 707-6566",
+      "all_phones": "(410) 707-6566; (888) 550-2879",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "709379",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/709379",
+      "name": "Diann Dillingham Miss",
+      "phone": "(513) 200-9029",
+      "all_phones": "(513) 200-9029; (800) 385-6901",
+      "email": "",
+      "current_sponsor": "I3 Lending Inc",
+      "current_position": "LO",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1750011",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1750011",
+      "name": "Edwina Janelle Mack",
+      "phone": "(843) 325-5466",
+      "all_phones": "(843) 325-5466",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1837709",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1837709",
+      "name": "FRANCISCO LAMADRID",
+      "phone": "(949) 278-6214",
+      "all_phones": "(949) 278-6214",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc",
+      "current_position": "Loan Originator",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "114150",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/114150",
+      "name": "Gerry K Young Jr",
+      "phone": "(337) 501-2987",
+      "all_phones": "(337) 501-2987; (713) 634-2719",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "current_position": "Mortgage Specialist",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "371832",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/371832",
+      "name": "JOSE EMILIO SABA",
+      "phone": "(407) 601-6622",
+      "all_phones": "(407) 601-6622; (407) 429-3838",
+      "email": "",
+      "current_sponsor": "I3 Lending Inc",
+      "current_position": "loan officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "478743",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/478743",
+      "name": "Jacob Datilma",
+      "phone": "(407) 832-4424",
+      "all_phones": "(407) 832-4424; (407) 358-5388",
+      "email": "",
+      "current_sponsor": "I3 Lending",
+      "current_position": "Loan Originator",
+      "city": "Downingtown",
+      "state": "PA"
+    },
+    {
+      "nmls_id": "276315",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/276315",
+      "name": "James Ephraim Weaver",
+      "phone": "(571) 344-9530",
+      "all_phones": "(571) 344-9530",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc",
+      "current_position": "Loan Originator",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "376169",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/376169",
+      "name": "Jean-Claude S Ghenassia",
+      "phone": "(305) 394-6271",
+      "all_phones": "(305) 394-6271",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "781785",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/781785",
+      "name": "Jeanine Estrada",
+      "phone": "(813) 843-6948",
+      "all_phones": "(813) 843-6948",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "181430",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/181430",
+      "name": "Jeffrey Levin",
+      "phone": "(240) 372-1556",
+      "all_phones": "(240) 372-1556",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1108773",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1108773",
+      "name": "Joel N Charles Sr",
+      "phone": "(407) 818-0047",
+      "all_phones": "(407) 818-0047; (800) 809-8536",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1233455",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1233455",
+      "name": "Jonathan Phineas Dyer",
+      "phone": "(773) 329-4128",
+      "all_phones": "(773) 329-4128",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2314983",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2314983",
+      "name": "Jonathon Thomas Aponte Mr",
+      "phone": "(917) 912-9008",
+      "all_phones": "(917) 912-9008",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2815894",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2815894",
+      "name": "Julian Binger",
+      "phone": "(305) 776-9784",
+      "all_phones": "(305) 776-9784",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "182732",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/182732",
+      "name": "Kevin J Noch",
+      "phone": "(216) 310-1496",
+      "all_phones": "(216) 310-1496",
+      "email": "",
+      "current_sponsor": "I 3 Lending Inc.",
+      "current_position": "Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2243137",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2243137",
+      "name": "LAKERIMONA CHANDRA JACKSON",
+      "phone": "(949) 331-1293",
+      "all_phones": "(949) 331-1293",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "current_position": "N/A",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1524436",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1524436",
+      "name": "LASKER M AHMED",
+      "phone": "(240) 888-4660",
+      "all_phones": "(240) 888-4660",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "369058",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/369058",
+      "name": "MANUEL VIZCARRA",
+      "phone": "(239) 273-9368",
+      "all_phones": "(239) 273-9368",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2050905",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2050905",
+      "name": "MUHAMMAD ZULQURNAIN",
+      "phone": "(410) 888-7860",
+      "all_phones": "(410) 888-7860; (240) 763-8329",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2256966",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2256966",
+      "name": "Maria Luci Nunes",
+      "phone": "(916) 425-4539",
+      "all_phones": "(916) 425-4539",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Fallbrook",
+      "state": "CA"
+    },
+    {
+      "nmls_id": "1104558",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1104558",
+      "name": "Matthew Peter Kawecki",
+      "phone": "(410) 365-1190",
+      "all_phones": "(410) 365-1190",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "current_position": "Loan Originator",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "779883",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/779883",
+      "name": "Nicholas Cicchetti",
+      "phone": "(561) 268-6926",
+      "all_phones": "(561) 268-6926; (800) 770-5175",
+      "email": "",
+      "current_sponsor": "I3 Lending, Inc",
+      "current_position": "Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1620073",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1620073",
+      "name": "Nicholas Vinh Nguyen",
+      "phone": "(352) 610-0228",
+      "all_phones": "(352) 610-0228",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1789726",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1789726",
+      "name": "Peggy Joyce Woods",
+      "phone": "(662) 401-7170",
+      "all_phones": "(662) 401-7170",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Tupelo",
+      "state": "MS"
+    },
+    {
+      "nmls_id": "1922379",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1922379",
+      "name": "Qinnan Wu",
+      "phone": "(469) 600-9077",
+      "all_phones": "(469) 600-9077",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "349063",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/349063",
+      "name": "Regina Evelyn Davis",
+      "phone": "(904) 210-7816",
+      "all_phones": "(904) 210-7816; (904) 379-5089",
+      "email": "",
+      "current_sponsor": "i 3 Lending Inc",
+      "current_position": "Loan Originator",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1165309",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1165309",
+      "name": "Rose B Joly",
+      "phone": "(407) 690-7262",
+      "all_phones": "(407) 690-7262",
+      "email": "",
+      "current_sponsor": "I3 LENDING, Inc",
+      "current_position": "MORTGAGE LOAN OFFICER",
+      "city": "longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1390774",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1390774",
+      "name": "Sapana Kanaiyalal Shah",
+      "phone": "(954) 716-7696",
+      "all_phones": "(954) 716-7696",
+      "email": "",
+      "current_sponsor": "i3 lending inc",
+      "current_position": "Principal Officer/Branch Manager/Chairman",
+      "city": "Miami",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1603853",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1603853",
+      "name": "Severine Nathalie Gualandi",
+      "phone": "(954) 254-8659",
+      "all_phones": "(954) 254-8659",
+      "email": "",
+      "current_sponsor": "i3 lending inc.",
+      "current_position": "LOAN ADVISOR",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2770164",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2770164",
+      "name": "Sheri Nelson",
+      "phone": "(435) 590-9039",
+      "all_phones": "(435) 590-9039",
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1680649",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1680649",
+      "name": "Sheryl Lynn Thompson Ms.",
+      "phone": "(310) 709-5663",
+      "all_phones": "(310) 709-5663",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Loan Processor/Loan Officer",
+      "city": "Los Angeles",
+      "state": "CA"
+    },
+    {
+      "nmls_id": "1606866",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1606866",
+      "name": "Sunil Srinivasa Murthy",
+      "phone": "(954) 716-7443",
+      "all_phones": "(954) 716-7443",
+      "email": "",
+      "current_sponsor": "i3 lending inc",
+      "current_position": "Loan Officer",
+      "city": "longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "341359",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/341359",
+      "name": "Thomas O'Dell Bailey",
+      "phone": "(901) 495-4274",
+      "all_phones": "(901) 495-4274",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "979625",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/979625",
+      "name": "Tina Young Barrett",
+      "phone": "(504) 430-1765",
+      "all_phones": "(504) 430-1765",
+      "email": "",
+      "current_sponsor": "I3 Lending Inc.",
+      "current_position": "Mortgage Loan Originator",
+      "city": "Longwood",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "237746",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/237746",
+      "name": "Troy Maurice Price",
+      "phone": "(215) 631-8130",
+      "all_phones": "(215) 631-8130",
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "current_position": "Mortgage Loan Officer",
+      "city": "Longwood",
+      "state": "FL"
+    }
+  ],
+  "unmatched": [
+    {
+      "nmls_id": "2108081",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2108081",
+      "name": "Maverick Austin Gamez",
+      "current_sponsor": "Inline Financial Corporation",
+      "phones": [
+        "(602) 451-1149"
+      ]
+    },
+    {
+      "nmls_id": "133024",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/133024",
+      "name": "ANTHONY LOMBARDO",
+      "current_sponsor": "Premier Mortgage Lending L.L.C.",
+      "phones": [
+        "(734) 782-5626",
+        "(734) 931-1319"
+      ]
+    },
+    {
+      "nmls_id": "873117",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/873117",
+      "name": "Adam Kallanous",
+      "current_sponsor": "loanDepot",
+      "phones": [
+        "(224) 765-0139",
+        "(031) 005-6933"
+      ]
+    },
+    {
+      "nmls_id": "1266392",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1266392",
+      "name": "Clifton James Hunter",
+      "current_sponsor": "Loan Factory, Inc.",
+      "phones": [
+        "(985) 249-9281"
+      ]
+    },
+    {
+      "nmls_id": "367472",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/367472",
+      "name": "Henry Ashford Wilson",
+      "current_sponsor": "Obsidian Financial Services, Inc.",
+      "phones": [
+        "(213) 909-6945",
+        "(909) 533-2224"
+      ]
+    },
+    {
+      "nmls_id": "2039961",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2039961",
+      "name": "Kathryn Lindsay Consiglio",
+      "current_sponsor": "",
+      "phones": [
+        "(513) 366-3438"
+      ]
+    },
+    {
+      "nmls_id": "370148",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/370148",
+      "name": "Lori Rachel Marotta",
+      "current_sponsor": "SIDDHI FINANCIALS LLC",
+      "phones": [
+        "(561) 883-5488",
+        "(561) 948-2108"
+      ]
+    },
+    {
+      "nmls_id": "626110",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/626110",
+      "name": "Michael Cruz",
+      "current_sponsor": "SecurityNational Mortgage Company",
+      "phones": [
+        "(407) 770-3273"
+      ]
+    },
+    {
+      "nmls_id": "1734927",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1734927",
+      "name": "Patrick Bosman",
+      "current_sponsor": "Equity Smart Home Loans, Inc.",
+      "phones": []
+    },
+    {
+      "nmls_id": "188242",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/188242",
+      "name": "Peggie Ann Cash",
+      "current_sponsor": "sentrix financial services",
+      "phones": [
+        "(901) 797-9990",
+        "(901) 797-9292"
+      ]
+    },
+    {
+      "nmls_id": "238604",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/238604",
+      "name": "Peter Randolph Haskins",
+      "current_sponsor": "Finish Line Mortgage Corp",
+      "phones": [
+        "(202) 957-5030",
+        "(202) 355-7555",
+        "(031) 009-3223"
+      ]
+    },
+    {
+      "nmls_id": "291838",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/291838",
+      "name": "Wuthipong Phuphanich",
+      "current_sponsor": "Lendworkz LLC",
+      "phones": [
+        "(813) 299-3320",
+        "(813) 200-3535"
+      ]
+    }
+  ]
+}

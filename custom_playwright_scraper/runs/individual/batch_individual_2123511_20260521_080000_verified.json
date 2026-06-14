@@ -1,0 +1,1421 @@
+{
+  "target_company": "Glory Mortgage LLC",
+  "total_mlos": 70,
+  "verified_count": 58,
+  "unmatched_count": 12,
+  "verified": [
+    {
+      "nmls_id": "2562483",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2562483",
+      "name": "Abigail Aragon",
+      "phone": "(505) 850-8356",
+      "all_phones": "(505) 850-8356",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2321655",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2321655",
+      "name": "Adejumoke Ajoke Fadase",
+      "phone": "",
+      "all_phones": "",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "MLO",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "MLO",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "229059",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/229059",
+      "name": "Adeyemi Wilson Adewole",
+      "phone": "(301) 343-0134",
+      "all_phones": "(301) 343-0134",
+      "email": "",
+      "current_sponsor": "Glory Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Mortgage Loan Officer",
+          "city": "Daytona",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Officer",
+      "city": "Daytona",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2422794",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2422794",
+      "name": "Alec Kendall Butcher",
+      "phone": "(817) 948-5575",
+      "all_phones": "(817) 948-5575",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "MLO",
+          "city": "Leander",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "MLO",
+      "city": "Leander",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2671826",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2671826",
+      "name": "Alexis Monroe",
+      "phone": "(614) 648-3704",
+      "all_phones": "(614) 648-3704",
+      "email": "",
+      "current_sponsor": "Glory Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Mortgage Loan Officer",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Officer",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2597380",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2597380",
+      "name": "Andrew Thomas Vance",
+      "phone": "(713) 252-6791",
+      "all_phones": "(713) 252-6791",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Leander",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Leander",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2617463",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2617463",
+      "name": "Angela Suzanne Kirkman Wilmoth",
+      "phone": "(336) 408-9531",
+      "all_phones": "(336) 408-9531",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Officer",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2383866",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2383866",
+      "name": "Angelica Lorisme",
+      "phone": "(540) 271-4071",
+      "all_phones": "(540) 271-4071",
+      "email": "",
+      "current_sponsor": "Glory Mortgage llc",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage llc",
+          "position": "Mortgage Loan Originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2461832",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2461832",
+      "name": "Anita Maria Abro",
+      "phone": "(832) 329-1236",
+      "all_phones": "(832) 329-1236",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "LOAN ORIGINATOR",
+          "city": "Willis",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "LOAN ORIGINATOR",
+      "city": "Willis",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "10238",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/10238",
+      "name": "Audia Antoinett Kerswell",
+      "phone": "(561) 800-6011",
+      "all_phones": "(561) 800-6011",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Branch Manager",
+          "city": "Winston Salem",
+          "state": "NC",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Branch Manager",
+      "city": "Winston Salem",
+      "state": "NC"
+    },
+    {
+      "nmls_id": "1690641",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1690641",
+      "name": "Austin Nathanael Jones",
+      "phone": "(740) 438-2937",
+      "all_phones": "(740) 438-2937",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Glory Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "N/A",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Glory Mortgage",
+          "position": "Mortgage Loan Originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "N/A",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1793130",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1793130",
+      "name": "Avi Collins",
+      "phone": "(407) 687-3703",
+      "all_phones": "(407) 687-3703",
+      "email": "",
+      "current_sponsor": "glory mortgage llc | health life license | healt and life agent",
+      "sponsors": [
+        {
+          "name": "glory mortgage llc",
+          "position": "mlo",
+          "city": "spring hill",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "health life license",
+          "position": "health and life agent",
+          "city": "oviedo",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "healt and life agent",
+          "position": "agent",
+          "city": "oviedo",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "mlo",
+      "city": "spring hill",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1854668",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1854668",
+      "name": "Barry Pan",
+      "phone": "(214) 808-9684",
+      "all_phones": "(214) 808-9684",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Officer",
+          "city": "Leander",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Leander",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2156624",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2156624",
+      "name": "Brandon Alexander Caldwell",
+      "phone": "(919) 721-4374",
+      "all_phones": "(919) 721-4374",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Edge Home Finance Corporation",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Officer",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Edge Home Finance Corporation",
+          "position": "Mortgage Loan Originator",
+          "city": "Minnetonka",
+          "state": "MN",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2646400",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2646400",
+      "name": "Brian Eric Lee Jensen",
+      "phone": "(971) 404-8742",
+      "all_phones": "(971) 404-8742",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC.",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC.",
+          "position": "MLO",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "MLO",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2623393",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2623393",
+      "name": "CHINEDU MKPULUMA",
+      "phone": "(301) 655-5099",
+      "all_phones": "(301) 655-5099",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "N/A",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "N/A",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1965787",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1965787",
+      "name": "CHRISTOPHER LEE WILLIAMS",
+      "phone": "(469) 587-9554",
+      "all_phones": "(469) 587-9554; (801) 216-7677",
+      "email": "",
+      "current_sponsor": "GLORY MORTGAGE",
+      "sponsors": [
+        {
+          "name": "GLORY MORTGAGE",
+          "position": "MORTGAGE LOAN ORIGINATOR",
+          "city": "Leander",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "MORTGAGE LOAN ORIGINATOR",
+      "city": "Leander",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2694498",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2694498",
+      "name": "Candace M Tash",
+      "phone": "(941) 322-7065",
+      "all_phones": "(941) 322-7065",
+      "email": "",
+      "current_sponsor": "Glory Mortgage, LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage, LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2259705",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2259705",
+      "name": "Carmel Woodard",
+      "phone": "(803) 370-3769",
+      "all_phones": "(803) 370-3769",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Licensed Loan Officer/ Loan Processor",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Licensed Loan Officer/ Loan Processor",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2346824",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2346824",
+      "name": "Cassandra Gene Emily Baniewicz",
+      "phone": "(315) 657-3777",
+      "all_phones": "(315) 657-3777",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "229739",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/229739",
+      "name": "Christine S Foster",
+      "phone": "(331) 575-7187",
+      "all_phones": "(331) 575-7187",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Officer",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "109286",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/109286",
+      "name": "Christopher Butler",
+      "phone": "(919) 633-5990",
+      "all_phones": "(919) 633-5990; (908) 382-9429",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Officer Assistant",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer Assistant",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1953385",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1953385",
+      "name": "Crystal LaShawn Clark",
+      "phone": "(704) 464-0618",
+      "all_phones": "(704) 464-0618; (984) 238-2245",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Originator",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "959475",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/959475",
+      "name": "DARRYL G AVERY SR",
+      "phone": "(770) 912-3754",
+      "all_phones": "(770) 912-3754; (833) 685-0859",
+      "email": "",
+      "current_sponsor": "GLORY MORTGAGE | Noble Mortgage Consultants LLC | Noble Commercial Mortgage Consultants",
+      "sponsors": [
+        {
+          "name": "GLORY MORTGAGE",
+          "position": "LOAN OFFICER",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Noble Mortgage Consultants LLC",
+          "position": "MANAGET",
+          "city": "Lawrenceville",
+          "state": "GA",
+          "nmls_id": ""
+        },
+        {
+          "name": "Noble Commercial Mortgage Consultants",
+          "position": "CEO",
+          "city": "LAWRENCEVILLE",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "LOAN OFFICER",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2678457",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2678457",
+      "name": "Dena Danielle Pina",
+      "phone": "(442) 373-8080",
+      "all_phones": "(442) 373-8080",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | DP SECURED INVESTMENTS LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        },
+        {
+          "name": "DP SECURED INVESTMENTS LLC",
+          "position": "Strategic Development Planner",
+          "city": "Sheridan",
+          "state": "WY",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "862865",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/862865",
+      "name": "Devonna Upshur Davidson",
+      "phone": "(770) 294-1550",
+      "all_phones": "(770) 294-1550",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Officer",
+          "city": "Daytona Beach Shores",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Officer",
+      "city": "Daytona Beach Shores",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2357686",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2357686",
+      "name": "Dominique Marie Accetturo",
+      "phone": "(954) 873-6228",
+      "all_phones": "(954) 873-6228",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Florida Homes Realty & Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Officer",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Florida Homes Realty & Mortgage",
+          "position": "Real Estate Sales Associate",
+          "city": "Jacksonville",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Officer",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2652445",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2652445",
+      "name": "Elena Sergeevna Semenyuk",
+      "phone": "(831) 224-5360",
+      "all_phones": "(831) 224-5360",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2533234",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2533234",
+      "name": "Fernando Daniel Montanez",
+      "phone": "(720) 829-5863",
+      "all_phones": "(720) 829-5863",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgager Loan Originator",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgager Loan Originator",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2716406",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2716406",
+      "name": "Grady Joseph Lopez",
+      "phone": "(214) 396-7166",
+      "all_phones": "(214) 396-7166",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Officer",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2692521",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2692521",
+      "name": "Gregory F Batiste Jr.",
+      "phone": "(281) 455-1086",
+      "all_phones": "(281) 455-1086",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Originator",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Originator",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2447224",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2447224",
+      "name": "Gurjeet Kaur",
+      "phone": "(206) 495-8200",
+      "all_phones": "(206) 495-8200",
+      "email": "",
+      "current_sponsor": "Glory Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Loan Officer",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2760186",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2760186",
+      "name": "Holly Nichole Rhoden",
+      "phone": "(205) 246-8635",
+      "all_phones": "(205) 246-8635",
+      "email": "",
+      "current_sponsor": "Glory Mortgage, LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage, LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Daytona Beach Shores",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Daytona Beach Shores",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2501950",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2501950",
+      "name": "James Edward Warren Jr",
+      "phone": "(727) 374-2990",
+      "all_phones": "(727) 374-2990",
+      "email": "",
+      "current_sponsor": "Glory Mortgage | Mangrove Financial Group",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Mortgage Loan Officer",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Mangrove Financial Group",
+          "position": "Independent Advisor",
+          "city": "St. Petersburg",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Officer",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2125025",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2125025",
+      "name": "Jarrell Curtis Cobb Sr",
+      "phone": "(980) 200-3410",
+      "all_phones": "(980) 200-3410",
+      "email": "",
+      "current_sponsor": "Glory Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Mortagage Loan Originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortagage Loan Originator",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "356695",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/356695",
+      "name": "Jeffrey Scott James",
+      "phone": "(866) 948-0003",
+      "all_phones": "(866) 948-0003",
+      "email": "",
+      "current_sponsor": "Glory mortgage",
+      "sponsors": [
+        {
+          "name": "Glory mortgage",
+          "position": "Branch manager",
+          "city": "Daytona",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Branch manager",
+      "city": "Daytona",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1338294",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1338294",
+      "name": "Jennifer Ann Pullen",
+      "phone": "(425) 876-5699",
+      "all_phones": "(425) 876-5699",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Originator",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2363092",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2363092",
+      "name": "Judith Mitchell Snow",
+      "phone": "(912) 429-1567",
+      "all_phones": "(912) 429-1567",
+      "email": "",
+      "current_sponsor": "Glory Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Mortgage Loan Officer",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Officer",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1978596",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1978596",
+      "name": "KERRY TYLER NORWOOD",
+      "phone": "(432) 770-5857",
+      "all_phones": "(432) 770-5857",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "N/A",
+          "city": "Leander",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "N/A",
+      "city": "Leander",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2249345",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2249345",
+      "name": "Karami Reed Thomas",
+      "phone": "(325) 518-4096",
+      "all_phones": "(325) 518-4096",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "1734051",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1734051",
+      "name": "Karen Elaine Woollett",
+      "phone": "(434) 401-6858",
+      "all_phones": "(434) 401-6858",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Originator",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2170603",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2170603",
+      "name": "Kiffany Yvette Stubbs",
+      "phone": "(817) 706-3335",
+      "all_phones": "(817) 706-3335",
+      "email": "",
+      "current_sponsor": "Glory Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Mortgage loan originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage loan originator",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2501952",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2501952",
+      "name": "Kimberly Nilce Tanner",
+      "phone": "(828) 557-1826",
+      "all_phones": "(828) 557-1826",
+      "email": "",
+      "current_sponsor": "Glory Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Loan Originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Originator",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "110384",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/110384",
+      "name": "Kimberly Verbal",
+      "phone": "(919) 519-1700",
+      "all_phones": "(919) 519-1700",
+      "email": "",
+      "current_sponsor": "Glory Mortgage | BCBS",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Mortgage Loan Officer",
+          "city": "Daytona Beach Shores, FL 32118",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "BCBS",
+          "position": "Financial/Reconciliation Analyst",
+          "city": "Durham",
+          "state": "NC",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Officer",
+      "city": "Daytona Beach Shores, FL 32118",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2046518",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2046518",
+      "name": "LaCharette Alexi Davis",
+      "phone": "(800) 458-3059",
+      "all_phones": "(800) 458-3059",
+      "email": "",
+      "current_sponsor": "Glory Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "MLO",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "MLO",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2283825",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2283825",
+      "name": "Lakeisha Melton Anthony",
+      "phone": "(919) 606-7612",
+      "all_phones": "(919) 606-7612",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2701960",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2701960",
+      "name": "Lakendrick Fisher",
+      "phone": "(810) 624-9232",
+      "all_phones": "(810) 624-9232",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC | Keller Williams Southwest",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        },
+        {
+          "name": "Keller Williams Southwest",
+          "position": "Real Estate Agent",
+          "city": "Sugar Land",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2222483",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2222483",
+      "name": "Lyssa Danielle Fuentes",
+      "phone": "(806) 416-4026",
+      "all_phones": "(806) 416-4026",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Leander",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Leander",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2529071",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2529071",
+      "name": "Mark Chandler Galvan",
+      "phone": "(214) 402-4114",
+      "all_phones": "(214) 402-4114",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Loan Officer",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2315230",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2315230",
+      "name": "Mark Wright",
+      "phone": "(347) 488-3048",
+      "all_phones": "(347) 488-3048",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Origination",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Origination",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2469314",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2469314",
+      "name": "Melissa L Tinney",
+      "phone": "(817) 994-5882",
+      "all_phones": "(817) 994-5882",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Branch Manager",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Branch Manager",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2572724",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2572724",
+      "name": "Michael David Spector",
+      "phone": "(336) 963-3972",
+      "all_phones": "(336) 963-3972",
+      "email": "",
+      "current_sponsor": "Glory Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Loan Officer",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2257808",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2257808",
+      "name": "Michael Jay Burkowski",
+      "phone": "(989) 882-5135",
+      "all_phones": "(989) 882-5135",
+      "email": "",
+      "current_sponsor": "Glory Mortgage | Camping World",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Mortgage Loan Originator",
+          "city": "Daytona",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Camping World",
+          "position": "Finance Manager",
+          "city": "Birch Run",
+          "state": "MI",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Daytona",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1007875",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1007875",
+      "name": "Michael Shawn Seely",
+      "phone": "(800) 458-3059",
+      "all_phones": "(800) 458-3059; (321) 821-0282",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "President",
+          "city": "Daytona Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "President",
+      "city": "Daytona Beach",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2067519",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2067519",
+      "name": "Michael Wheeler",
+      "phone": "(352) 323-8147",
+      "all_phones": "(352) 323-8147; (844) 586-8324",
+      "email": "",
+      "current_sponsor": "Glory Mortgage",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage",
+          "position": "Mortgage Loan Originator",
+          "city": "Daytona",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Daytona",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "754875",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/754875",
+      "name": "Michel Saint Convin",
+      "phone": "(703) 505-5300",
+      "all_phones": "(703) 505-5300",
+      "email": "",
+      "current_sponsor": "GLORY MORTGAGE LLC",
+      "sponsors": [
+        {
+          "name": "GLORY MORTGAGE LLC",
+          "position": "MORTGAGE LOAN ORIGINATOR",
+          "city": "DAYTONA BEACH",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "MORTGAGE LOAN ORIGINATOR",
+      "city": "DAYTONA BEACH",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1991042",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1991042",
+      "name": "Miguel Angel Ramos",
+      "phone": "(469) 655-9638",
+      "all_phones": "(469) 655-9638",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage loan originator",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage loan originator",
+      "city": "Andrews",
+      "state": "TX"
+    },
+    {
+      "nmls_id": "2560616",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2560616",
+      "name": "Nathan Lester",
+      "phone": "(817) 880-2879",
+      "all_phones": "(817) 880-2879",
+      "email": "",
+      "current_sponsor": "Glory Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "Glory Mortgage LLC",
+          "position": "Mortgage Loan Officer",
+          "city": "Andrews",
+          "state": "TX",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Officer",
+      "city": "Andrews",
+      "state": "TX"
+    }
+  ],
+  "unmatched": [
+    {
+      "nmls_id": "2821134",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2821134",
+      "name": "Austin Aronn Young",
+      "current_sponsor": "",
+      "phones": [
+        "(352) 607-6354"
+      ]
+    },
+    {
+      "nmls_id": "2460410",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2460410",
+      "name": "Balazs Doyle",
+      "current_sponsor": "",
+      "phones": [
+        "(443) 277-6222"
+      ]
+    },
+    {
+      "nmls_id": "2756866",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2756866",
+      "name": "Brandon Jamal James",
+      "current_sponsor": "",
+      "phones": [
+        "(919) 280-0486"
+      ]
+    },
+    {
+      "nmls_id": "418855",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/418855",
+      "name": "Catherine Sue Muzaffer",
+      "current_sponsor": "Glory Mortgage Inc",
+      "phones": [
+        "(303) 501-2661"
+      ]
+    },
+    {
+      "nmls_id": "2630691",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2630691",
+      "name": "Cheree A Clemons",
+      "current_sponsor": "",
+      "phones": [
+        "(512) 265-6988"
+      ]
+    },
+    {
+      "nmls_id": "2514892",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2514892",
+      "name": "Chris Leonord",
+      "current_sponsor": "Network Funding, L.P.",
+      "phones": [
+        "(561) 346-3139"
+      ]
+    },
+    {
+      "nmls_id": "396582",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/396582",
+      "name": "Damien Ali Johnson",
+      "current_sponsor": "Reliance First Capital, LLC",
+      "phones": [
+        "(704) 970-1483"
+      ]
+    },
+    {
+      "nmls_id": "1436316",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1436316",
+      "name": "Derrick Finch Jr",
+      "current_sponsor": "",
+      "phones": [
+        "(919) 333-6817"
+      ]
+    },
+    {
+      "nmls_id": "2808373",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2808373",
+      "name": "Jorge Leonardo Albert Arias",
+      "current_sponsor": "Empire Network Realty",
+      "phones": [
+        "(407) 633-2207"
+      ]
+    },
+    {
+      "nmls_id": "2423674",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2423674",
+      "name": "Joseph N Odell Sr",
+      "current_sponsor": "",
+      "phones": [
+        "(919) 637-3534"
+      ]
+    },
+    {
+      "nmls_id": "1217025",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1217025",
+      "name": "La Toya Hollice Coleman",
+      "current_sponsor": "",
+      "phones": [
+        "(832) 872-1337"
+      ]
+    },
+    {
+      "nmls_id": "2310702",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2310702",
+      "name": "Moses Uchenna Ohale Jr",
+      "current_sponsor": "Risk Strategies",
+      "phones": [
+        "(443) 915-2593",
+        "(031) 007-8212"
+      ]
+    }
+  ]
+}

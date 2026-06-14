@@ -1,0 +1,437 @@
+{
+  "target_company": "American Pacific Mortgage Corporation",
+  "target_nmls_id": "",
+  "total_mlos": 20,
+  "verified_count": 20,
+  "unmatched_count": 0,
+  "verified": [
+    {
+      "nmls_id": "1933615",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1933615",
+      "name": "Amber N Cowart",
+      "phone": "(706) 612-5386",
+      "all_phones": "(706) 612-5386",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Processor",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Processor",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "2535571",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2535571",
+      "name": "Amber Nicole Bracy",
+      "phone": "(770) 365-7299",
+      "all_phones": "(770) 365-7299",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "N/A",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "N/A",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "985451",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/985451",
+      "name": "Andrea Roslyn Guevara Rowland",
+      "phone": "(404) 667-1645",
+      "all_phones": "(404) 667-1645",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Sales Leader",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Sales Leader",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "1632090",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1632090",
+      "name": "Annah Bailey",
+      "phone": "(678) 287-0081",
+      "all_phones": "(678) 287-0081; (678) 990-2833",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Loan Officer",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "179452",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/179452",
+      "name": "Benjamin Rincon",
+      "phone": "(404) 252-2211",
+      "all_phones": "(404) 252-2211; (404) 252-8580",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Branch Manager",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Branch Manager",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "314831",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/314831",
+      "name": "Catherine Theresa Signorile",
+      "phone": "(404) 422-8649",
+      "all_phones": "(404) 422-8649",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Branch Manager",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Branch Manager",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "204238",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/204238",
+      "name": "Daniel H Dull",
+      "phone": "(770) 971-9106",
+      "all_phones": "(770) 971-9106",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Sales Leader",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Sales Leader",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "1122134",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1122134",
+      "name": "Fernando Alexander Lobo",
+      "phone": "(678) 997-2694",
+      "all_phones": "(678) 997-2694; (678) 971-6262",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Loan Officer",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "202207",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/202207",
+      "name": "Gustavo Enrique Lobo",
+      "phone": "(678) 316-4592",
+      "all_phones": "(678) 316-4592",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Division Director",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Division Director",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "81487",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/81487",
+      "name": "John T Gibson",
+      "phone": "(404) 401-8968",
+      "all_phones": "(404) 401-8968",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Sales Leader",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Sales Leader",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "2539420",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2539420",
+      "name": "Juan Carlos Jimenez Franco",
+      "phone": "(678) 595-1976",
+      "all_phones": "(678) 595-1976; (678) 221-0229",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation | Atlanta Neighborhood Realty, Inc.",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Loan Officer",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        },
+        {
+          "name": "Atlanta Neighborhood Realty, Inc.",
+          "position": "Broker / Realtor",
+          "city": "Atlanta",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "200669",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/200669",
+      "name": "Lamphoune Taysavang",
+      "phone": "(678) 859-6423",
+      "all_phones": "(678) 859-6423; (678) 456-1647",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Loan Officer",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "2167607",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2167607",
+      "name": "LolaMarie Norton Dodd",
+      "phone": "(240) 581-3024",
+      "all_phones": "(240) 581-3024",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Loan Assistant",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Assistant",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "151949",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/151949",
+      "name": "Lorin Jay Millwood",
+      "phone": "(404) 673-9503",
+      "all_phones": "(404) 673-9503",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Branch Manager",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Branch Manager",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "118218",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/118218",
+      "name": "Robert Clint Webb Jr",
+      "phone": "(704) 616-1680",
+      "all_phones": "(704) 616-1680",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Branch Manager",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Branch Manager",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "1426639",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1426639",
+      "name": "Sara Dixon Dearing",
+      "phone": "(404) 886-0179",
+      "all_phones": "(404) 886-0179",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Loan Officer",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "209103",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/209103",
+      "name": "Silvia M Contreras",
+      "phone": "(678) 997-2063",
+      "all_phones": "(678) 997-2063",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Divisional Director",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Divisional Director",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "1479058",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1479058",
+      "name": "Victor Kevin De Jesus Matias",
+      "phone": "(404) 660-7232",
+      "all_phones": "(404) 660-7232; (678) 456-1920",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Loan Assistant",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Assistant",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "113221",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/113221",
+      "name": "William Matthew Leslie",
+      "phone": "(678) 631-1041",
+      "all_phones": "(678) 631-1041; (678) 456-1622",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Sales Leader",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Sales Leader",
+      "city": "Gainesville",
+      "state": "GA"
+    },
+    {
+      "nmls_id": "285704",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/285704",
+      "name": "Xavier Patricio Flores",
+      "phone": "(404) 252-2211",
+      "all_phones": "(404) 252-2211; (404) 252-8580",
+      "email": "",
+      "current_sponsor": "American Pacific Mortgage Corporation",
+      "sponsors": [
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Loan Officer",
+          "city": "Gainesville",
+          "state": "GA",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Gainesville",
+      "state": "GA"
+    }
+  ],
+  "unmatched": []
+}

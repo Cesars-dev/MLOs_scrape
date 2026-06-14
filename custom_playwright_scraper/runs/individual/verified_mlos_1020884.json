@@ -1,0 +1,2007 @@
+{
+  "company_id": "1020884",
+  "company_name": "i3 Lending Inc.",
+  "total_mlos": 57,
+  "true_positives_count": 45,
+  "false_positives_count": 11,
+  "no_sponsor_count": 1,
+  "true_positives": [
+    {
+      "nmls_id": "240771",
+      "name": "ANTHONY LLOYD JENKINS",
+      "phone": "(843) 509-4850",
+      "all_phones": [
+        "(843) 509-4850",
+        "(888) 379-5123",
+        "(521) 603-1135",
+        "(600) 120-5200"
+      ],
+      "email": "",
+      "current_sponsor": "I3 Lending Inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "08/2016",
+          "to": "Present",
+          "employer": "I3 Lending Inc",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1505249",
+      "name": "Alexander Scott Vance",
+      "phone": "(407) 821-4663",
+      "all_phones": [
+        "(407) 821-4663",
+        "(208) 150-5249"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "01/2026",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "01/2026",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "09/2024",
+          "to": "Present",
+          "employer": "Nationwide Loans, Inc",
+          "position": "Loan Originator",
+          "city": "Carlsbad",
+          "state": "CA",
+          "zip": "92011",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "09/2024",
+          "to": "Present",
+          "employer": "Nationwide Loans, Inc",
+          "position": "Loan Originator",
+          "city": "Carlsbad",
+          "state": "CA",
+          "zip": "92011",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "2396077",
+      "name": "Allen Emmanuel Lulu",
+      "phone": "(240) 870-0550",
+      "all_phones": [
+        "(240) 870-0550"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "08/2024",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "04/2022",
+          "to": "Present",
+          "employer": "Fairfax Realty Select",
+          "position": "Real Estate Agent",
+          "city": "Falls Church",
+          "state": "VA",
+          "zip": "22042",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "220387",
+      "name": "Angelique Daschille Best",
+      "phone": "(301) 773-0707",
+      "all_phones": [
+        "(301) 773-0707",
+        "(240) 266-2353"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "12/2017",
+          "to": "Present",
+          "employer": "i3 Lending, Inc",
+          "position": "Mortgage Loan Originator",
+          "city": "longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "01/2016",
+          "to": "Present",
+          "employer": "i3 Lending",
+          "position": "Mortgage Loan Originator",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "01/1995",
+          "to": "Present",
+          "employer": "best financial",
+          "position": "President",
+          "city": "largo",
+          "state": "MD",
+          "zip": "20774",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "377950",
+      "name": "Brittni Rene Broxton",
+      "phone": "(863) 651-1523",
+      "all_phones": [
+        "(863) 651-1523"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "01/2018",
+          "to": "Present",
+          "employer": "i3 Lending",
+          "position": "Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1025361",
+      "name": "Bryant D Benitez Ferreira",
+      "phone": "(240) 406-0308",
+      "all_phones": [
+        "(240) 406-0308"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "09/2021",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "784442",
+      "name": "Cedric D Harris",
+      "phone": "(732) 238-1143",
+      "all_phones": [
+        "(732) 238-1143",
+        "(732) 791-5773"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "04/2020",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Branch Manager",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "185921",
+      "name": "Cynthia Renee Cash",
+      "phone": "(901) 484-6626",
+      "all_phones": [
+        "(901) 484-6626",
+        "(901) 797-9292"
+      ],
+      "email": "",
+      "current_sponsor": "I3 Lending Inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "12/2018",
+          "to": "Present",
+          "employer": "I3 Lending Inc",
+          "position": "Loan Originator",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "08/2003",
+          "to": "Present",
+          "employer": "Southwest comminuty College",
+          "position": "Professor",
+          "city": "Memphis",
+          "state": "TN",
+          "zip": "31864",
+          "isFinServ": "No",
+          "isCurrent": true
+        },
+        {
+          "from": "01/1994",
+          "to": "Present",
+          "employer": "Credit Consulting Services",
+          "position": "Owner",
+          "city": "Memphis",
+          "state": "TN",
+          "zip": "38175",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "387148",
+      "name": "David M Ginsburg",
+      "phone": "(954) 662-4368",
+      "all_phones": [
+        "(954) 662-4368",
+        "(866) 595-1572"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "11/2016",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Loan Originator",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "05/2012",
+          "to": "Present",
+          "employer": "Sentrix",
+          "position": "Originator",
+          "city": "Boca Raton",
+          "state": "FL",
+          "zip": "33433",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "01/2009",
+          "to": "Present",
+          "employer": "Lawyers Support Group",
+          "position": "Managing Director",
+          "city": "Fort Lauderdale",
+          "state": "FL",
+          "zip": "33312",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "202592",
+      "name": "David Thomas Besok",
+      "phone": "(410) 707-6566",
+      "all_phones": [
+        "(410) 707-6566",
+        "(888) 550-2879"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "10/2018",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Mortgage Loan Originator",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "709379",
+      "name": "Diann Dillingham Miss",
+      "phone": "(513) 200-9029",
+      "all_phones": [
+        "(513) 200-9029",
+        "(800) 385-6901"
+      ],
+      "email": "",
+      "current_sponsor": "I3 Lending Inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "09/2015",
+          "to": "Present",
+          "employer": "I3 Lending Inc",
+          "position": "LO",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "07/2009",
+          "to": "Present",
+          "employer": "Princeton City Schools",
+          "position": "Receptionist",
+          "city": "Cincinnati",
+          "state": "OH",
+          "zip": "45246",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1750011",
+      "name": "Edwina Janelle Mack",
+      "phone": "(843) 325-5466",
+      "all_phones": [
+        "(843) 325-5466"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "08/2018",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1837709",
+      "name": "FRANCISCO LAMADRID",
+      "phone": "(949) 278-6214",
+      "all_phones": [
+        "(949) 278-6214"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "08/2020",
+          "to": "Present",
+          "employer": "i3 Lending, Inc",
+          "position": "Loan Originator",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "114150",
+      "name": "Gerry K Young Jr",
+      "phone": "(337) 501-2987",
+      "all_phones": [
+        "(337) 501-2987",
+        "(713) 634-2719"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "10/2015",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Mortgage Specialist",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "371832",
+      "name": "JOSE EMILIO SABA",
+      "phone": "(407) 601-6622",
+      "all_phones": [
+        "(407) 601-6622",
+        "(407) 429-3838"
+      ],
+      "email": "",
+      "current_sponsor": "I3 Lending Inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "10/2015",
+          "to": "Present",
+          "employer": "I3 Lending Inc",
+          "position": "loan officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "478743",
+      "name": "Jacob Datilma",
+      "phone": "(407) 832-4424",
+      "all_phones": [
+        "(407) 832-4424",
+        "(407) 358-5388"
+      ],
+      "email": "",
+      "current_sponsor": "I3 Lending",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "10/2015",
+          "to": "Present",
+          "employer": "I3 Lending",
+          "position": "Loan Originator",
+          "city": "Downingtown",
+          "state": "PA",
+          "zip": "19335",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "01/2009",
+          "to": "Present",
+          "employer": "Simplicity Investment Realty",
+          "position": "Real Estate Broker",
+          "city": "Orlando",
+          "state": "FL",
+          "zip": "32819",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "276315",
+      "name": "James Ephraim Weaver",
+      "phone": "(571) 344-9530",
+      "all_phones": [
+        "(571) 344-9530"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "01/2019",
+          "to": "Present",
+          "employer": "i3 Lending Inc",
+          "position": "Loan Originator",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "376169",
+      "name": "Jean-Claude S Ghenassia",
+      "phone": "(305) 394-6271",
+      "all_phones": [
+        "(305) 394-6271"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "09/2015",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Originator",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "781785",
+      "name": "Jeanine Estrada",
+      "phone": "(813) 843-6948",
+      "all_phones": [
+        "(813) 843-6948"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "01/2019",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "181430",
+      "name": "Jeffrey Levin",
+      "phone": "(240) 372-1556",
+      "all_phones": [
+        "(240) 372-1556",
+        "(031) 008-9670"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "02/2024",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "01/2023",
+          "to": "Present",
+          "employer": "Pinewood Financial LLC",
+          "position": "Commercial Lender",
+          "city": "Greenbelt",
+          "state": "MD",
+          "zip": "20770",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1108773",
+      "name": "Joel N Charles Sr",
+      "phone": "(407) 818-0047",
+      "all_phones": [
+        "(407) 818-0047",
+        "(800) 809-8536"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "04/2025",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1233455",
+      "name": "Jonathan Phineas Dyer",
+      "phone": "(773) 329-4128",
+      "all_phones": [
+        "(773) 329-4128",
+        "(031) 003-9020"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "04/2025",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "2314983",
+      "name": "Jonathon Thomas Aponte Mr",
+      "phone": "(917) 912-9008",
+      "all_phones": [
+        "(917) 912-9008"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "01/2023",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "12/2018",
+          "to": "Present",
+          "employer": "S.I. Cool Pools",
+          "position": "General Manager/Vice President",
+          "city": "Staten Island",
+          "state": "NY",
+          "zip": "10303",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "2815894",
+      "name": "Julian Binger",
+      "phone": "(305) 776-9784",
+      "all_phones": [
+        "(305) 776-9784"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "03/2026",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "03/2026",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "03/2016",
+          "to": "Present",
+          "employer": "MRKT",
+          "position": "SALES",
+          "city": "Miami",
+          "state": "FL",
+          "zip": "33137",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "182732",
+      "name": "Kevin J Noch",
+      "phone": "(216) 310-1496",
+      "all_phones": [
+        "(216) 310-1496"
+      ],
+      "email": "",
+      "current_sponsor": "I 3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "10/2016",
+          "to": "Present",
+          "employer": "I 3 Lending Inc.",
+          "position": "Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "2243137",
+      "name": "LAKERIMONA CHANDRA JACKSON",
+      "phone": "(949) 331-1293",
+      "all_phones": [
+        "(949) 331-1293"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "03/2026",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "N/A",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1524436",
+      "name": "LASKER M AHMED",
+      "phone": "(240) 888-4660",
+      "all_phones": [
+        "(240) 888-4660"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "06/2021",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "369058",
+      "name": "MANUEL VIZCARRA",
+      "phone": "(239) 273-9368",
+      "all_phones": [
+        "(239) 273-9368"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "08/2020",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "06/2017",
+          "to": "Present",
+          "employer": "PREMIERE PLUS REALTY",
+          "position": "Selling agent",
+          "city": "NAPLES",
+          "state": "FL",
+          "zip": "34109",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "2050905",
+      "name": "MUHAMMAD ZULQURNAIN",
+      "phone": "(410) 888-7860",
+      "all_phones": [
+        "(410) 888-7860",
+        "(240) 763-8329"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "10/2021",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "04/2016",
+          "to": "Present",
+          "employer": "STATE OF MARYLAND -SDAT",
+          "position": "DATABASE SPECIALIST",
+          "city": "BALTIMORE",
+          "state": "MD",
+          "zip": "21201",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "2256966",
+      "name": "Maria Luci Nunes",
+      "phone": "(916) 425-4539",
+      "all_phones": [
+        "(916) 425-4539"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "02/2022",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Fallbrook",
+          "state": "CA",
+          "zip": "92028",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "02/1993",
+          "to": "Present",
+          "employer": "Folsom-Cordova Education Association",
+          "position": "teacher- retired",
+          "city": "Rancho Cordova",
+          "state": "CA",
+          "zip": "95742",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1104558",
+      "name": "Matthew Peter Kawecki",
+      "phone": "(410) 365-1190",
+      "all_phones": [
+        "(410) 365-1190"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "09/2025",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Loan Originator",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "779883",
+      "name": "Nicholas Cicchetti",
+      "phone": "(561) 268-6926",
+      "all_phones": [
+        "(561) 268-6926",
+        "(800) 770-5175"
+      ],
+      "email": "",
+      "current_sponsor": "I3 Lending, Inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "01/2018",
+          "to": "Present",
+          "employer": "I3 Lending, Inc",
+          "position": "Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1620073",
+      "name": "Nicholas Vinh Nguyen",
+      "phone": "(352) 610-0228",
+      "all_phones": [
+        "(352) 610-0228"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "06/2022",
+          "to": "Present",
+          "employer": "i3 Lending Inc",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "07/2019",
+          "to": "Present",
+          "employer": "ScribeAmerica",
+          "position": "TeleScribe",
+          "city": "Fort Lauderdale",
+          "state": "FL",
+          "zip": "33301",
+          "isFinServ": "No",
+          "isCurrent": true
+        },
+        {
+          "from": "08/2017",
+          "to": "Present",
+          "employer": "University of Central Florida",
+          "position": "Full-Time Student",
+          "city": "Orlando",
+          "state": "FL",
+          "zip": "32816",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1789726",
+      "name": "Peggy Joyce Woods",
+      "phone": "(662) 401-7170",
+      "all_phones": [
+        "(662) 401-7170"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "06/2022",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Tupelo",
+          "state": "MS",
+          "zip": "38801",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "08/2016",
+          "to": "Present",
+          "employer": "MISSISSIPPI HOMEBUYER EDUCATION CENTER",
+          "position": "HOUSING COUNSELOR",
+          "city": "JACKSON",
+          "state": "MS",
+          "zip": "39213",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "06/2012",
+          "to": "Present",
+          "employer": "HELPING HANDS REALTY LLC",
+          "position": "REALTOR",
+          "city": "TUPELO MS",
+          "state": "MS",
+          "zip": "38801",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1922379",
+      "name": "Qinnan Wu",
+      "phone": "(469) 600-9077",
+      "all_phones": [
+        "(469) 600-9077",
+        "(031) 007-8813"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "05/2022",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "12/2021",
+          "to": "Present",
+          "employer": "Scope Mortgage LLC",
+          "position": "Operator",
+          "city": "Carrollton",
+          "state": "TX",
+          "zip": "75010",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "349063",
+      "name": "Regina Evelyn Davis",
+      "phone": "(904) 210-7816",
+      "all_phones": [
+        "(904) 210-7816",
+        "(904) 379-5089"
+      ],
+      "email": "",
+      "current_sponsor": "i 3 Lending Inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "01/2018",
+          "to": "Present",
+          "employer": "i 3 Lending Inc",
+          "position": "Loan Originator",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1165309",
+      "name": "Rose B Joly",
+      "phone": "(407) 690-7262",
+      "all_phones": [
+        "(407) 690-7262"
+      ],
+      "email": "",
+      "current_sponsor": "I3 LENDING, Inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "09/2015",
+          "to": "Present",
+          "employer": "I3 LENDING, Inc",
+          "position": "MORTGAGE LOAN OFFICER",
+          "city": "longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "11/2014",
+          "to": "Present",
+          "employer": "sentrix financial",
+          "position": "mortgage loan originator",
+          "city": "melbourne",
+          "state": "FL",
+          "zip": "32901",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1390774",
+      "name": "Sapana Kanaiyalal Shah",
+      "phone": "(954) 716-7696",
+      "all_phones": [
+        "(954) 716-7696",
+        "(031) 005-4462"
+      ],
+      "email": "",
+      "current_sponsor": "i3 lending inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "12/2017",
+          "to": "Present",
+          "employer": "i3 lending inc",
+          "position": "Principal Officer/Branch Manager/Chairman",
+          "city": "Miami",
+          "state": "FL",
+          "zip": "33142",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "07/2015",
+          "to": "Present",
+          "employer": "i3 lending inc",
+          "position": "Investor/Principal Officer/Chairman",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1603853",
+      "name": "Severine Nathalie Gualandi",
+      "phone": "(954) 254-8659",
+      "all_phones": [
+        "(954) 254-8659"
+      ],
+      "email": "",
+      "current_sponsor": "i3 lending inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "11/2020",
+          "to": "Present",
+          "employer": "i3 lending inc.",
+          "position": "LOAN ADVISOR",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "11/2020",
+          "to": "Present",
+          "employer": "I3LENDING INC",
+          "position": "LOAN ADVISOR",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "10/2014",
+          "to": "Present",
+          "employer": "SEVAYA LLC",
+          "position": "OWNER MANAGER SELF EMPLOYED",
+          "city": "St Petersburg",
+          "state": "FL",
+          "zip": "33702",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "2770164",
+      "name": "Sheri Nelson",
+      "phone": "(435) 590-9039",
+      "all_phones": [
+        "(435) 590-9039"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "03/2026",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Mortgage Loan Originator",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "08/2016",
+          "to": "Present",
+          "employer": "Scentsy, Inc",
+          "position": "Independent Consultant",
+          "city": "Meridian",
+          "state": "ID",
+          "zip": "83642",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1680649",
+      "name": "Sheryl Lynn Thompson Ms.",
+      "phone": "(310) 709-5663",
+      "all_phones": [
+        "(310) 709-5663"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "04/2026",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Loan Processor/Loan Officer",
+          "city": "Los Angeles",
+          "state": "CA",
+          "zip": "90028",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1606866",
+      "name": "Sunil Srinivasa Murthy",
+      "phone": "(954) 716-7443",
+      "all_phones": [
+        "(954) 716-7443",
+        "(031) 006-7131"
+      ],
+      "email": "",
+      "current_sponsor": "i3 lending inc",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "08/2018",
+          "to": "Present",
+          "employer": "i3 lending inc",
+          "position": "Loan Officer",
+          "city": "longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "341359",
+      "name": "Thomas O'Dell Bailey",
+      "phone": "(901) 495-4274",
+      "all_phones": [
+        "(901) 495-4274"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "10/2022",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "979625",
+      "name": "Tina Young Barrett",
+      "phone": "(504) 430-1765",
+      "all_phones": [
+        "(504) 430-1765"
+      ],
+      "email": "",
+      "current_sponsor": "I3 Lending Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "09/2015",
+          "to": "Present",
+          "employer": "I3 Lending Inc.",
+          "position": "Mortgage Loan Originator",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "237746",
+      "name": "Troy Maurice Price",
+      "phone": "(215) 631-8130",
+      "all_phones": [
+        "(215) 631-8130",
+        "(031) 002-7883"
+      ],
+      "email": "",
+      "current_sponsor": "i3 Lending, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "01/2023",
+          "to": "Present",
+          "employer": "i3 Lending, Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    }
+  ],
+  "false_positives": [
+    {
+      "nmls_id": "2108081",
+      "name": "Maverick Austin Gamez",
+      "phone": "(602) 451-1149",
+      "all_phones": [
+        "(602) 451-1149"
+      ],
+      "email": "",
+      "current_sponsor": "Inline Financial Corporation",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "04/2022",
+          "to": "Present",
+          "employer": "Inline Financial Corporation",
+          "position": "Loan Officer",
+          "city": "Scottsdale",
+          "state": "AZ",
+          "zip": "85254",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "07/2021",
+          "to": "Present",
+          "employer": "City of Goodyear",
+          "position": "Firefighter",
+          "city": "Goodyear",
+          "state": "AZ",
+          "zip": "85338",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "133024",
+      "name": "ANTHONY LOMBARDO",
+      "phone": "(734) 782-5626",
+      "all_phones": [
+        "(734) 782-5626",
+        "(734) 931-1319"
+      ],
+      "email": "",
+      "current_sponsor": "Premier Mortgage Lending L.L.C.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "11/2016",
+          "to": "Present",
+          "employer": "Premier Mortgage Lending L.L.C.",
+          "position": "mortgage consultant",
+          "city": "CLINTON TOWNSHIP",
+          "state": "MI",
+          "zip": "48038",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "02/2016",
+          "to": "Present",
+          "employer": "PREMIER MORTGAGE LENDING",
+          "position": "loan officer",
+          "city": "dallas",
+          "state": "TX",
+          "zip": "75254",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "11/2015",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "11/2015",
+          "to": "Present",
+          "employer": "I3 Lending",
+          "position": "LOAN OFFICER",
+          "city": "longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "873117",
+      "name": "Adam Kallanous",
+      "phone": "(224) 765-0139",
+      "all_phones": [
+        "(224) 765-0139",
+        "(031) 005-6933"
+      ],
+      "email": "",
+      "current_sponsor": "loanDepot",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "09/2019",
+          "to": "Present",
+          "employer": "loanDepot",
+          "position": "Mortgage Loan Originator",
+          "city": "Park Ridge",
+          "state": "IL",
+          "zip": "60068",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "03/2013",
+          "to": "Present",
+          "employer": "Mid America Mortgage, Inc.",
+          "position": "Branch Manager",
+          "city": "Schaumburg",
+          "state": "IL",
+          "zip": "60173",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1266392",
+      "name": "Clifton James Hunter",
+      "phone": "(985) 249-9281",
+      "all_phones": [
+        "(985) 249-9281"
+      ],
+      "email": "",
+      "current_sponsor": "Loan Factory, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "12/2025",
+          "to": "Present",
+          "employer": "Loan Factory, Inc.",
+          "position": "Loan Officer",
+          "city": "San Jose",
+          "state": "CA",
+          "zip": "95122",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "05/2019",
+          "to": "Present",
+          "employer": "i3 Lending Inc",
+          "position": "Mortgage Broker",
+          "city": "Houston",
+          "state": "TX",
+          "zip": "77042",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "367472",
+      "name": "Henry Ashford Wilson",
+      "phone": "(213) 909-6945",
+      "all_phones": [
+        "(213) 909-6945",
+        "(909) 533-2224"
+      ],
+      "email": "",
+      "current_sponsor": "Obsidian Financial Services, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "06/2016",
+          "to": "Present",
+          "employer": "Obsidian Financial Services, Inc.",
+          "position": "Loan Officer",
+          "city": "San Bernadino",
+          "state": "CA",
+          "zip": "92407",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "12/2015",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Mortgage Loan Originator",
+          "city": "Fallbrook",
+          "state": "CA",
+          "zip": "92028",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "07/2010",
+          "to": "Present",
+          "employer": "HP Financial Marketing",
+          "position": "Mortgage Broker",
+          "city": "Beverly Hills",
+          "state": "CA",
+          "zip": "90211",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "07/2010",
+          "to": "Present",
+          "employer": "Beverly Hills Homes and Estates",
+          "position": "Broker  Owner",
+          "city": "Beverly Hills",
+          "state": "CA",
+          "zip": "90211",
+          "isFinServ": "No",
+          "isCurrent": true
+        },
+        {
+          "from": "01/2010",
+          "to": "Present",
+          "employer": "San Bernardino Homes and Estates",
+          "position": "Broker/ Owner",
+          "city": "San Bernardino",
+          "state": "CA",
+          "zip": "92407",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "370148",
+      "name": "Lori Rachel Marotta",
+      "phone": "(561) 883-5488",
+      "all_phones": [
+        "(561) 883-5488",
+        "(561) 948-2108"
+      ],
+      "email": "",
+      "current_sponsor": "SIDDHI FINANCIALS LLC",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "08/2024",
+          "to": "Present",
+          "employer": "SIDDHI FINANCIALS LLC",
+          "position": "Mortgage Loan Officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "02/2018",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Branch Manager",
+          "city": "Miami",
+          "state": "FL",
+          "zip": "33142",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "09/2015",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Loan officer",
+          "city": "Longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "626110",
+      "name": "Michael Cruz",
+      "phone": "(407) 770-3273",
+      "all_phones": [
+        "(407) 770-3273"
+      ],
+      "email": "",
+      "current_sponsor": "SecurityNational Mortgage Company",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "09/2015",
+          "to": "Present",
+          "employer": "SecurityNational Mortgage Company",
+          "position": "Loan Officer",
+          "city": "Orlando",
+          "state": "FL",
+          "zip": "32801",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "1734927",
+      "name": "Patrick Bosman",
+      "phone": "",
+      "all_phones": [],
+      "email": "",
+      "current_sponsor": "Equity Smart Home Loans, Inc.",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "01/2025",
+          "to": "Present",
+          "employer": "Equity Smart Home Loans, Inc.",
+          "position": "Loan Officer",
+          "city": "South Pasadena",
+          "state": "FL",
+          "zip": "91030",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "08/2017",
+          "to": "Present",
+          "employer": "Premium Real Estate services",
+          "position": "Real estate agent",
+          "city": "Orlando",
+          "state": "FL",
+          "zip": "32835",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "188242",
+      "name": "Peggie Ann Cash",
+      "phone": "(901) 797-9990",
+      "all_phones": [
+        "(901) 797-9990",
+        "(901) 797-9292"
+      ],
+      "email": "",
+      "current_sponsor": "sentrix financial services",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "12/2012",
+          "to": "Present",
+          "employer": "sentrix financial services",
+          "position": "Loan Officer",
+          "city": "melbourne",
+          "state": "FL",
+          "zip": "32935",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "10/2010",
+          "to": "Present",
+          "employer": "gordmans",
+          "position": "sales associate",
+          "city": "memphis",
+          "state": "TN",
+          "zip": "38125",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "238604",
+      "name": "Peter Randolph Haskins",
+      "phone": "(202) 957-5030",
+      "all_phones": [
+        "(202) 957-5030",
+        "(202) 355-7555",
+        "(031) 009-3223"
+      ],
+      "email": "",
+      "current_sponsor": "Finish Line Mortgage Corp",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "01/2026",
+          "to": "Present",
+          "employer": "Finish Line Mortgage Corp",
+          "position": "N/A",
+          "city": "Calabasas",
+          "state": "CA",
+          "zip": "91302",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "01/2026",
+          "to": "Present",
+          "employer": "Finish Line Mortgage Corp",
+          "position": "CEO",
+          "city": "Calabasas",
+          "state": "CA",
+          "zip": "91302",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "10/2025",
+          "to": "Present",
+          "employer": "Coast2Coast Mortgage, LLC",
+          "position": "N/A",
+          "city": "St. Augustine",
+          "state": "FL",
+          "zip": "32084",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "10/2025",
+          "to": "Present",
+          "employer": "Coast2Coast Mortgage, LLC",
+          "position": "Loan Originator",
+          "city": "St. Augustine",
+          "state": "FL",
+          "zip": "32084",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "10/2018",
+          "to": "Present",
+          "employer": "I3 lending, inc",
+          "position": "branch Manager",
+          "city": "longwood",
+          "state": "FL",
+          "zip": "32750",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "01/2017",
+          "to": "Present",
+          "employer": "i3 lending, inc",
+          "position": "Assistant Branch Manager",
+          "city": "Fallbrook",
+          "state": "CA",
+          "zip": "92028",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        },
+        {
+          "from": "01/2016",
+          "to": "Present",
+          "employer": "i3 Lending Inc.",
+          "position": "Mortgage Loan Officer",
+          "city": "Fallbrook",
+          "state": "CA",
+          "zip": "92028",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    },
+    {
+      "nmls_id": "291838",
+      "name": "Wuthipong Phuphanich",
+      "phone": "(813) 299-3320",
+      "all_phones": [
+        "(813) 299-3320",
+        "(813) 200-3535"
+      ],
+      "email": "",
+      "current_sponsor": "Lendworkz LLC",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "11/2025",
+          "to": "Present",
+          "employer": "Lendworkz LLC",
+          "position": "Loan Originator/Broker",
+          "city": "Lutz",
+          "state": "FL",
+          "zip": "33548",
+          "isFinServ": "Yes",
+          "isCurrent": true
+        }
+      ]
+    }
+  ],
+  "no_sponsor": [
+    {
+      "nmls_id": "2039961",
+      "name": "Kathryn Lindsay Consiglio",
+      "phone": "(513) 366-3438",
+      "all_phones": [
+        "(513) 366-3438"
+      ],
+      "email": "",
+      "current_sponsor": "",
+      "authorized_company": "",
+      "authorized_nmls_id": "",
+      "employment": [
+        {
+          "from": "03/2025",
+          "to": "Present",
+          "employer": "Werstil Companies",
+          "position": "Commercial Real Estate Specialist",
+          "city": "Hollidaysburg",
+          "state": "PA",
+          "zip": "16648",
+          "isFinServ": "No",
+          "isCurrent": true
+        }
+      ]
+    }
+  ]
+}

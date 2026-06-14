@@ -1,0 +1,472 @@
+{
+  "target_company": "Guaranteed Rate, Inc.",
+  "target_nmls_id": "",
+  "total_mlos": 20,
+  "verified_count": 20,
+  "unmatched_count": 0,
+  "verified": [
+    {
+      "nmls_id": "1996959",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1996959",
+      "name": "Barlan Quintana",
+      "phone": "(786) 556-4419",
+      "all_phones": "(786) 556-4419",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc. | BROD LLC",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "VP of Mortgage Lending",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "BROD LLC",
+          "position": "Self-Employed",
+          "city": "Miami",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "VP of Mortgage Lending",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "954758",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/954758",
+      "name": "Bashar Khalid Hamad",
+      "phone": "(213) 925-0545",
+      "all_phones": "(213) 925-0545",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "VP of Mortgage Lending",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "VP of Mortgage Lending",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "79065",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/79065",
+      "name": "Bruce Seth Salik",
+      "phone": "(845) 423-3300",
+      "all_phones": "(845) 423-3300; (312) 265-3019",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "Branch Manager",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Branch Manager",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "51156",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/51156",
+      "name": "Catherine E Haddad",
+      "phone": "(848) 203-2272",
+      "all_phones": "(848) 203-2272; (973) 882-4560",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "Producing Branch Sales Manager",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Producing Branch Sales Manager",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "57521",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/57521",
+      "name": "Chava Chaya Kahan",
+      "phone": "(917) 613-3819",
+      "all_phones": "(917) 613-3819",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "VP of Mortgage Lending",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "VP of Mortgage Lending",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2597615",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2597615",
+      "name": "DANIEL PARDO",
+      "phone": "(786) 286-1452",
+      "all_phones": "(786) 286-1452",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc. | NAMASTE BEHAVIOR",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "VP of Mortgage Lending",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "NAMASTE BEHAVIOR",
+          "position": "THERAPIST",
+          "city": "MIAMI",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "VP of Mortgage Lending",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "374416",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/374416",
+      "name": "EDEL GARCIA",
+      "phone": "(305) 772-4514",
+      "all_phones": "(305) 772-4514",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "VP of Mortgage Lending",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "VP of Mortgage Lending",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1691004",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1691004",
+      "name": "Gilberto Antonio Worthington III",
+      "phone": "(305) 926-3329",
+      "all_phones": "(305) 926-3329",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc. | Transact Ultd",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "VP of Mortgage Lending",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Transact Ultd",
+          "position": "Partner",
+          "city": "Davie",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "VP of Mortgage Lending",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2290949",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2290949",
+      "name": "HEIDI LEQUERIQUE",
+      "phone": "(954) 817-6089",
+      "all_phones": "(954) 817-6089",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc. | Real Estate Boutique of So Fla",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "VP of Mortgage Lending",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Real Estate Boutique of So Fla",
+          "position": "Broker/Owner",
+          "city": "Pembroke Pines",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "VP of Mortgage Lending",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "371526",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/371526",
+      "name": "JOSE L FIGUEROA",
+      "phone": "(786) 261-3453",
+      "all_phones": "(786) 261-3453; (305) 777-9827",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "Sales Manager",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Sales Manager",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "795429",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/795429",
+      "name": "Kelly Jo Borich",
+      "phone": "(386) 852-3088",
+      "all_phones": "(386) 852-3088",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "N/A",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "N/A",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1126465",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1126465",
+      "name": "Lanying Debra Mayers",
+      "phone": "(312) 752-1100",
+      "all_phones": "(312) 752-1100",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "N/A",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "N/A",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1539716",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1539716",
+      "name": "Lourdes Guzman-Cosme",
+      "phone": "(954) 812-1835",
+      "all_phones": "(954) 812-1835",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "Branch Manager",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Branch Manager",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "860387",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/860387",
+      "name": "Martin Alejandro Ramirez",
+      "phone": "(954) 683-3466",
+      "all_phones": "(954) 683-3466",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "N/A",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "N/A",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2299273",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2299273",
+      "name": "Moises Omar Hall Escobar",
+      "phone": "(904) 572-0530",
+      "all_phones": "(904) 572-0530",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "VP of Mortgage Lending",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "VP of Mortgage Lending",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "486125",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/486125",
+      "name": "Moshe Niv",
+      "phone": "(773) 294-9362",
+      "all_phones": "(773) 294-9362",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "SVP of Mortgage Lending/Branch Manager",
+          "city": "Southington",
+          "state": "CT",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "SVP of Mortgage Lending/Branch Manager",
+      "city": "Southington",
+      "state": "CT"
+    },
+    {
+      "nmls_id": "1382274",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1382274",
+      "name": "Nicholas Frederick Dokken",
+      "phone": "(612) 998-6692",
+      "all_phones": "(612) 998-6692",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "VP of Mortgage Lending",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "VP of Mortgage Lending",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2459410",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2459410",
+      "name": "Nikola Spadijer",
+      "phone": "(786) 723-8325",
+      "all_phones": "(786) 723-8325",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc. | XYZ Logistics LLC | Mytrends Inc",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "VP of Mortgage Lending",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "XYZ Logistics LLC",
+          "position": "Owner",
+          "city": "Miami",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Mytrends Inc",
+          "position": "Co-Owner",
+          "city": "Miami",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "VP of Mortgage Lending",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2018092",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2018092",
+      "name": "Raymary Pardo Leon",
+      "phone": "(305) 914-1432",
+      "all_phones": "(305) 914-1432",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "Vice President of Mortgage Lending",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Vice President of Mortgage Lending",
+      "city": "Coral Springs",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1922725",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1922725",
+      "name": "Richard Anthony Aldana",
+      "phone": "(561) 226-4258",
+      "all_phones": "(561) 226-4258",
+      "email": "",
+      "current_sponsor": "Guaranteed Rate, Inc.",
+      "sponsors": [
+        {
+          "name": "Guaranteed Rate, Inc.",
+          "position": "Licensed Sales Assistant",
+          "city": "Coral Springs",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Licensed Sales Assistant",
+      "city": "Coral Springs",
+      "state": "FL"
+    }
+  ],
+  "unmatched": []
+}

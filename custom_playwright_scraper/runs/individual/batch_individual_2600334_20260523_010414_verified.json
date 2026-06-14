@@ -1,0 +1,542 @@
+{
+  "target_company": "MORTGAGES NATION LLC",
+  "target_nmls_id": "",
+  "total_mlos": 18,
+  "verified_count": 18,
+  "unmatched_count": 0,
+  "verified": [
+    {
+      "nmls_id": "2657363",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2657363",
+      "name": "Abel Alberto Hernandez Garcia Mr",
+      "phone": "(786) 608-5773",
+      "all_phones": "(786) 608-5773",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | FLORIDA REALTY OF MIAMI CORP",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "FLORIDA REALTY OF MIAMI CORP",
+          "position": "REALTOR",
+          "city": "MIAMI",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2600873",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2600873",
+      "name": "Arturo Marquez",
+      "phone": "(305) 639-5126",
+      "all_phones": "(305) 639-5126",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | Schenker Inc",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "Schenker Inc",
+          "position": "Air Export Coordinator",
+          "city": "Miami",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2617946",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2617946",
+      "name": "Bryan Hoyos",
+      "phone": "(305) 219-0680",
+      "all_phones": "(305) 219-0680",
+      "email": "",
+      "current_sponsor": "Mortgages Nation | SCRIVAS",
+      "sponsors": [
+        {
+          "name": "Mortgages Nation",
+          "position": "Loan Officer",
+          "city": "Miami Lakes",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "SCRIVAS",
+          "position": "Medical Scribe",
+          "city": "Miami",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "Miami Lakes",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "1484279",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1484279",
+      "name": "CUINDNEY DAVID MANTILLA",
+      "phone": "(203) 508-2407",
+      "all_phones": "(203) 508-2407",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | A&D Mortgage LLC",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "A&D Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Ft. Lauderdale",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2262834",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2262834",
+      "name": "DANIELA VELEZ",
+      "phone": "(305) 938-5707",
+      "all_phones": "(305) 938-5707",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | NEWGARD DEVELOPMENT GROUP",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Miami Lakes",
+          "state": "FL",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "NEWGARD DEVELOPMENT GROUP",
+          "position": "REAL ESTATE BROKER",
+          "city": "MIAMI",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Miami Lakes",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "348424",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/348424",
+      "name": "Enrique M Rodriguez",
+      "phone": "(954) 695-8904",
+      "all_phones": "(954) 695-8904",
+      "email": "",
+      "current_sponsor": "Mortgages Nation LLC",
+      "sponsors": [
+        {
+          "name": "Mortgages Nation LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Miami Lakes",
+          "state": "FL",
+          "nmls_id": "2600334"
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Miami Lakes",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2640413",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2640413",
+      "name": "Evelin Izaguirre Gonzalez",
+      "phone": "(786) 624-8514",
+      "all_phones": "(786) 624-8514",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | Mortages Nation LLC | Unemployed",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "Mortages Nation LLC",
+          "position": "senior Loan Officer",
+          "city": "Miami Lakes",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Unemployed",
+          "position": "post pregnancy Housewife",
+          "city": "Miami",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2140984",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2140984",
+      "name": "Lisandro Sky",
+      "phone": "(305) 797-8988",
+      "all_phones": "(305) 797-8988",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | Mortgages Nation LLC",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "Manager/President",
+          "city": "Miami Lakes",
+          "state": "FL",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "Mortgages Nation LLC",
+          "position": "Manager/President",
+          "city": "MIAMI LAKES",
+          "state": "FL",
+          "nmls_id": "2600334"
+        }
+      ],
+      "current_position": "Manager/President",
+      "city": "Miami Lakes",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2594830",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2594830",
+      "name": "Maday Perez Dominguez",
+      "phone": "(305) 927-9408",
+      "all_phones": "(305) 927-9408",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | World Children Therapy Center",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "World Children Therapy Center",
+          "position": "Registered Behavior Technician",
+          "city": "Hialeah",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2753135",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2753135",
+      "name": "Maria Gabriela Shrimplin",
+      "phone": "(407) 436-1142",
+      "all_phones": "(407) 436-1142",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | United States Postal Service USPS",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "United States Postal Service USPS",
+          "position": "Postmaster",
+          "city": "Kenansville",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2024735",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2024735",
+      "name": "Mariana Beatriz Leon Salazar",
+      "phone": "(786) 257-6003",
+      "all_phones": "(786) 257-6003",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | PMF Inc | self employed",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "PMF Inc",
+          "position": "Mortgage Loan Officer",
+          "city": "Hollywood",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "self employed",
+          "position": "self employed",
+          "city": "doral",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2744379",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2744379",
+      "name": "Nelson Arro Diaz",
+      "phone": "(305) 890-7794",
+      "all_phones": "(305) 890-7794",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | MARATHON FIRE RESCUE",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "MARATHON FIRE RESCUE",
+          "position": "FIREFIGHTER/PARAMEDIC",
+          "city": "MARATHON",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2621880",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2621880",
+      "name": "Paula Gallego",
+      "phone": "(786) 340-3641",
+      "all_phones": "(786) 340-3641",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | A&D Mortgage LLC | DEZER Platinum REALTY",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "A&D Mortgage LLC",
+          "position": "Mortgage Loan Originator",
+          "city": "Ft Lauderdale",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "DEZER Platinum REALTY",
+          "position": "Real Estate Agent",
+          "city": "Sunny Isles Beach",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2617285",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2617285",
+      "name": "Randy Hoyos",
+      "phone": "(786) 803-6548",
+      "all_phones": "(786) 803-6548",
+      "email": "",
+      "current_sponsor": "Mortgages nation",
+      "sponsors": [
+        {
+          "name": "Mortgages nation",
+          "position": "Mortgage Loan Originator",
+          "city": "Miami",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Mortgage Loan Originator",
+      "city": "Miami",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2043073",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2043073",
+      "name": "Vanessa Gala",
+      "phone": "(786) 326-8655",
+      "all_phones": "(786) 326-8655",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | AV Capital Advisors LLC",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "AV Capital Advisors LLC",
+          "position": "Realtor",
+          "city": "Miami",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "330020",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/330020",
+      "name": "William Patrick Lowen",
+      "phone": "(816) 728-2856",
+      "all_phones": "(816) 728-2856",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | Lowen Enterprise LLC",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "Loan Officer",
+          "city": "MIAMI LAKES",
+          "state": "FL",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "Lowen Enterprise LLC",
+          "position": "Member",
+          "city": "GRAIN VALLEY",
+          "state": "MO",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "Loan Officer",
+      "city": "MIAMI LAKES",
+      "state": "FL"
+    },
+    {
+      "nmls_id": "2652374",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2652374",
+      "name": "Yenisleydis Fleitas",
+      "phone": "(786) 395-1365",
+      "all_phones": "(786) 395-1365",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | American Pacific Mortgage Corporation | Seminole Hardrock Hotel and casino",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "",
+          "city": "",
+          "state": "",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "American Pacific Mortgage Corporation",
+          "position": "Loan Officer",
+          "city": "Miami",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Seminole Hardrock Hotel and casino",
+          "position": "Table Games Dealer",
+          "city": "Davie",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "",
+      "city": "",
+      "state": ""
+    },
+    {
+      "nmls_id": "2159271",
+      "url": "https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/2159271",
+      "name": "Yesmin Alabart Pino",
+      "phone": "(786) 277-1353",
+      "all_phones": "(786) 277-1353",
+      "email": "",
+      "current_sponsor": "MORTGAGES NATION LLC | ESSEX HOME LOANS CORP | Realty ONE Group Evolution | Gold Coast Schools",
+      "sponsors": [
+        {
+          "name": "MORTGAGES NATION LLC",
+          "position": "N/A",
+          "city": "Miami Lakes",
+          "state": "FL",
+          "nmls_id": "2600334"
+        },
+        {
+          "name": "ESSEX HOME LOANS CORP",
+          "position": "LOAN ORIGINATOR",
+          "city": "MIAMI",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Realty ONE Group Evolution",
+          "position": "Real Estate Agent",
+          "city": "Pembroke Pines",
+          "state": "FL",
+          "nmls_id": ""
+        },
+        {
+          "name": "Gold Coast Schools",
+          "position": "Instructor",
+          "city": "Tamarac",
+          "state": "FL",
+          "nmls_id": ""
+        }
+      ],
+      "current_position": "N/A",
+      "city": "Miami Lakes",
+      "state": "FL"
+    }
+  ],
+  "unmatched": []
+}

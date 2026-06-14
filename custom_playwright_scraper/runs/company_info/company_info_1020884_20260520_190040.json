@@ -1,0 +1,16 @@
+[
+  {
+    "nmls_id": "1020884",
+    "legal_name": "i3 Lending Inc.",
+    "#error": false,
+    "#debug": {
+      "requestId": "spOHGgMxP45ZHKL",
+      "url": "https://www.nmlsconsumeraccess.org/",
+      "loadedUrl": "https://www.nmlsconsumeraccess.org/",
+      "method": "GET",
+      "retryCount": 0,
+      "errorMessages": [],
+      "statusCode": 200
+    }
+  }
+]

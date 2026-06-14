@@ -1,0 +1,11 @@
+{
+  "name": "nmls-mlo-scraper",
+  "version": "0.1.0",
+  "description": "Scrapes NMLS Consumer Access for MLO data including phone numbers via BotDetect CAPTCHA solving",
+  "main": "main.js",
+  "type": "module",
+  "dependencies": {
+    "apify": "^3.0.0",
+    "playwright": "^1.40.0"
+  }
+}
